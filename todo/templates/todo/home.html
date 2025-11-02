@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+  <h2>Welcome, {{ user.username }} 👋</h2>
+
+  <form method="POST">
+    {% csrf_token %}
+    <input type="text" name="title" placeholder="Add a new task..." required>
+    <button type="submit">Add</button>
+  </form>
+
+  <ul>
+    {% for todo in todos %}
+      <li>
+        {{ todo.title }}
+        {% if todo.completed %}
+          ✅
+        {% else %}
+          ❌
+        {% endif %}
+        <a href="{% url 'delete_todo' todo.id %}">Delete</a>
+      </li>
+    {% empty %}
+      <li>No tasks yet!</li>
+    {% endfor %}
+  </ul>
+
+  <a href="{% url 'logout' %}">Logout</a>
+</div>
+{% endblock %}

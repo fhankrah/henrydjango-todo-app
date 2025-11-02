@@ -1,0 +1,94 @@
+/* ==== General Page Styling ==== */
+body {
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ==== Container Card ==== */
+.container {
+  background-color: #fff;
+  width: 400px;
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h2 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* ==== Form Styling ==== */
+form {
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 18px;
+  background-color: #5563DE;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #3f4ac4;
+}
+
+/* ==== Todo List ==== */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: #f5f5f5;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li a {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+li a:hover {
+  color: #b71c1c;
+}
+
+/* ==== Auth Links ==== */
+a {
+  text-decoration: none;
+  color: #5563DE;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
